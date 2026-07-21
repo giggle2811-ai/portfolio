@@ -7,8 +7,12 @@ nav{
     display: flex;
     justify-content: space-between;
     padding: 10px 20px;
+    align-items: center;
 }
-
+.logo img{
+    width: 100px;
+    height: auto;
+}
 .menu{
     display: flex;
     list-style: none;
@@ -48,5 +52,8 @@ footer {
     color: aliceblue;
 text-align: center;
 padding: 10px;
+section.benner{
+    text-align: ;
+}
 
 }
