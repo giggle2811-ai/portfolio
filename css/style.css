@@ -3,57 +3,63 @@
     padding: 0;
     box-sizing: border-box;
 }
+
 nav{
     display: flex;
     justify-content: space-between;
-    padding: 10px 20px;
+    /*padding: 10px 20px; */
     align-items: center;
 }
+
 .logo img{
     width: 100px;
     height: auto;
 }
+
 .menu{
     display: flex;
     list-style: none;
 }
-.menu li {
+
+.menu li{
     margin-left: 10px;
 }
+
 .menu li a{
     text-decoration: none;
-    color: blueviolet;
+    color: rgb(239, 144, 246);
 }
-section.benner{
-    background-color: rgb(130, 193, 248);
+
+section.banner{
+    background-color: rgb(228, 101, 156);
     height: 400px;
     display: flex;
     justify-content: center;
     align-items: center;
     text-align: center;
 }
+
 main{
     display: flex;
     grid-template-columns: 1fr 1fr 1fr;
 }
-main div {
+
+main div{
     padding: 20px;
     justify-content: center;
     text-align: center;
 }
-main div img {
+
+main div img{
     width: auto;
     height: 200px;
-    border-radius: 10px;
-    margin-bottom: 20px;
-}
-footer {
-    background-color: fuchsia;
-    color: aliceblue;
-text-align: center;
-padding: 10px;
-section.benner{
-    text-align: ;
 }
 
+footer{
+    background-color: rgb(139, 232, 255);
+    color: cornflowerblue;
+    text-align: center;
+    padding: 10px;
 }
+
+
